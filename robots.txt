@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://caparanha.github.io/achadinhos-do-capitao/sitemap.xml
+Sitemap: https://achadinhosdocapitao.com.br/sitemap.xml
